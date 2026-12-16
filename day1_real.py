@@ -20,7 +20,7 @@ print(result)
 import json
 
 with open("clean_user.json","w") as f:
-    json.dump(result,f,indent=2)
+    json.dump(result,f,indent=1)
 
 print("Saved to clean_user.json")
 
