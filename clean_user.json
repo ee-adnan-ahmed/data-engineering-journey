@@ -2,11 +2,13 @@
   {
     "name": "Ali",
     "email": "ali@test.com",
-    "age": 23
+    "age": 23,
+    "phone": "03123456789"
   },
   {
     "name": "Johan",
     "email": "johan@test.com",
-    "age": 30
+    "age": 30,
+    "phone": "03123456789"
   }
 ]
