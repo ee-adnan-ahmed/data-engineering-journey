@@ -38,17 +38,17 @@ def clean_users_ver3(people):
 
 result_v3 = clean_users_ver3(user)
 print(result_v3)
-list = [result_v1,result_v2,result_v3]
+results = [result_v1,result_v2,result_v3]
 import json
 
-for index,data in enumerate(list,start=1):
+for index,data in enumerate(results,start=1):
     with open(f"clean_user_v{index}.json","w") as f:
         json.dump(data,f,indent=2)
         print("Saved to clean_user.json")
 
 
 try:
-    for index,data in enumerate(list,start=1):
+    for index,data in enumerate(results         ,start=1):
         with open(f"no_folder/clean_user_v{index}.json","w") as f:
             json.dump(data,f,indent=2)
 except FileNotFoundError:
