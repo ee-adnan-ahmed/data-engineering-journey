@@ -18,9 +18,9 @@ import json
 
 def fetch_users(url):
     try:
-        reponse = requests.get(url)
-        reponse.raise_for_status()
-        return reponse.json()
+        response = requests.get(url, timeout=100)
+        response.raise_for_status()
+        return response.json()
     except requests.exceptions.RequestException as e:
         print("API request:", e)
         return []
