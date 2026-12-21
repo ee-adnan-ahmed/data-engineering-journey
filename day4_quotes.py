@@ -43,10 +43,11 @@ def  parse_quotes(html):
     quotes = []
     for block in blocks:
             quote = block.find("span",class_="text").text.strip()
-            quote = quote.replace("\u201c","").replace("\u201d","").strip()
+            quote = quote.replace("\u201c", "").replace("\u201d", "").strip()
+            quote = quote.replace("“","").replace("”","").strip()
             author = block.find("small", class_="author").text.strip()
-            tags = block.find("div", class_="tags").find("meta",class_="keywords").get("content","")
-            tags = tags.split(",")
+            meta = block.find("div", class_="tags").find("meta",class_="keywords")
+            tags = meta.get("content","").split(",") if meta else []
 
             if not quote or not author:
                  continue
@@ -78,6 +79,9 @@ def main():
     with open("quotes_clean.csv","w",encoding="utf-8",newline="") as f:
         writer = csv.DictWriter(f,fieldnames=fieldname)
         writer.writeheader()
+
+        csv_rows = [{**q, "tags": ", ".join(q["tags"])} for q in all_quotes]
+        writer.writerows(csv_rows)
         writer.writerows(all_quotes)
 
     with open("quotes_clean.json","w",encoding="utf-8") as f:
