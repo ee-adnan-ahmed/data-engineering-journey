@@ -16,7 +16,7 @@
 #     print("Rating classes:", first.find("p",class_="star-rating")["class"])
 #     print("Stock:", first.find("p",class_="instock availability").text.strip())
 # except requests.exceptions.RequestException as e:
-#     print("Request fail;ed",e)
+#     print("Request failed",e)
 
 
 import requests
