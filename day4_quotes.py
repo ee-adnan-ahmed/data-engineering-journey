@@ -82,7 +82,6 @@ def main():
 
         csv_rows = [{**q, "tags": ", ".join(q["tags"])} for q in all_quotes]
         writer.writerows(csv_rows)
-        writer.writerows(all_quotes)
 
     with open("quotes_clean.json","w",encoding="utf-8") as f:
         json.dump(all_quotes,f,indent=2)
