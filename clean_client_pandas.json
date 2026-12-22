@@ -1,0 +1,23 @@
+[
+  {
+    "name":"Ali",
+    "email":"ali@test.com",
+    "age":23.0,
+    "phone":"03123456789",
+    "spend":150.5
+  },
+  {
+    "name":"Johan",
+    "email":"johan@test.com",
+    "age":30.0,
+    "phone":"03123456789",
+    "spend":0.0
+  },
+  {
+    "name":"Usman",
+    "email":"usman@mail.com",
+    "age":28.0,
+    "phone":"03211234567",
+    "spend":200.75
+  }
+]
